@@ -1,0 +1,78 @@
+{"id": 1, "group": "email", "text": "문의: user@domain.com", "expected": {"email": ["user@domain.com"]}, "note": "기본"}
+{"id": 2, "group": "email", "text": "이메일은 test.user@sub.domain.co.kr입니다", "expected": {"email": ["test.user@sub.domain.co.kr"]}, "note": "점·서브도메인·조사"}
+{"id": 3, "group": "email", "text": "담당자(user.name+event@my-shop.io)에게 보내세요", "expected": {"email": ["user.name+event@my-shop.io"]}, "note": "플러스 태그·괄호"}
+{"id": 4, "group": "email", "text": "Support@Example.COM 으로 회신 바랍니다", "expected": {"email": ["support@example.com"]}, "note": "대문자"}
+{"id": 5, "group": "email", "text": "kim_01@school.ac.kr, lee-02@school.ac.kr 두 곳으로 제출", "expected": {"email": ["kim_01@school.ac.kr", "lee-02@school.ac.kr"]}, "note": "여러 개"}
+{"id": 6, "group": "email", "text": "<admin@test-site.org>에서 온 메일입니다", "expected": {"email": ["admin@test-site.org"]}, "note": "꺾쇠"}
+{"id": 7, "group": "email", "text": "메일주소:hello123@naver.com.", "expected": {"email": ["hello123@naver.com"]}, "note": "문장 끝 마침표"}
+{"id": 8, "group": "email", "text": "user@localhost 는 외부에서 쓸 수 없습니다", "expected": {}, "note": "최상위 도메인 없음"}
+{"id": 9, "group": "email", "text": "잘못된 주소 a..b@domain.com 은 반송됩니다", "expected": {}, "note": "점 연속"}
+{"id": 10, "group": "email", "text": "트위터 계정 @codyssey 를 팔로우하세요", "expected": {}, "note": "멘션"}
+{"id": 11, "group": "email", "text": "연락은 minsu [at] gmail.com 으로 주세요", "expected": {"email": ["minsu@gmail.com"]}, "note": "변형 표기"}
+{"id": 12, "group": "email", "text": "고해상도 이미지는 icon@2x.png 파일을 쓰세요", "expected": {}, "note": "파일명"}
+{"id": 13, "group": "email", "text": "메일은 hong골뱅이naver.com 입니다", "expected": {"email": ["hong@naver.com"]}, "note": "한글 골뱅이"}
+{"id": 14, "group": "phone", "text": "연락처: 010-1234-5678", "expected": {"phone": ["010-1234-5678"]}, "note": "기본"}
+{"id": 15, "group": "phone", "text": "전화번호는 02-123-4567 또는 031-1234-5678", "expected": {"phone": ["02-123-4567", "031-1234-5678"]}, "note": "지역번호"}
+{"id": 16, "group": "phone", "text": "01098765432로 문자 주세요", "expected": {"phone": ["010-9876-5432"]}, "note": "구분자 없음"}
+{"id": 17, "group": "phone", "text": "폰 010.2222.3333 입니다", "expected": {"phone": ["010-2222-3333"]}, "note": "점"}
+{"id": 18, "group": "phone", "text": "010 5555 6666 으로 전화 바랍니다", "expected": {"phone": ["010-5555-6666"]}, "note": "공백"}
+{"id": 19, "group": "phone", "text": "해외에서는 +82-10-1234-5678 로 거세요", "expected": {"phone": ["010-1234-5678"]}, "note": "국제 표기"}
+{"id": 20, "group": "phone", "text": "사무실 (02)987-6543, 팩스 (051) 765-4321", "expected": {"phone": ["02-987-6543", "051-765-4321"]}, "note": "괄호"}
+{"id": 21, "group": "phone", "text": "고객센터 1588-1234 (평일 9시~18시)", "expected": {"phone": ["1588-1234"]}, "note": "대표번호"}
+{"id": 22, "group": "phone", "text": "인터넷전화 070-8888-9999, 안심번호 0507-1111-2222", "expected": {"phone": ["070-8888-9999", "0507-1111-2222"]}, "note": "070·050x"}
+{"id": 23, "group": "phone", "text": "계좌번호는 110-234-567890 입니다", "expected": {}, "note": "계좌번호"}
+{"id": 24, "group": "phone", "text": "송장번호 123456789012 를 확인하세요", "expected": {}, "note": "송장번호"}
+{"id": 25, "group": "phone", "text": "카드 1588-1234-5678-9012 는 정지되었습니다", "expected": {}, "note": "카드번호"}
+{"id": 26, "group": "phone", "text": "연락처는 공일공-일이삼사-오육칠팔입니다", "expected": {"phone": ["010-1234-5678"]}, "note": "한글 숫자"}
+{"id": 27, "group": "phone", "text": "주문번호 010-2024-0115 건이 접수되었습니다", "expected": {}, "note": "전화 모양의 주문번호"}
+{"id": 28, "group": "phone", "text": "담당자 번호는 010-1234-5678~9 입니다", "expected": {"phone": ["010-1234-5678", "010-1234-5679"]}, "note": "끝자리 범위"}
+{"id": 29, "group": "date", "text": "일시: 2024년 3월 15일", "expected": {"date": ["2024-03-15"]}, "note": "한글형"}
+{"id": 30, "group": "date", "text": "기한: 2024/03/15, 2024-03-16", "expected": {"date": ["2024-03-15", "2024-03-16"]}, "note": "슬래시·하이픈"}
+{"id": 31, "group": "date", "text": "2024.1.5. 자 공문을 확인하세요", "expected": {"date": ["2024-01-05"]}, "note": "점"}
+{"id": 32, "group": "date", "text": "작성일 '24.12.31", "expected": {"date": ["2024-12-31"]}, "note": "두 자리 연도"}
+{"id": 33, "group": "date", "text": "24년 1월 15일 회의록", "expected": {"date": ["2024-01-15"]}, "note": "두 자리 한글형"}
+{"id": 34, "group": "date", "text": "2024년1월15일까지 접수", "expected": {"date": ["2024-01-15"]}, "note": "붙여쓰기"}
+{"id": 35, "group": "date", "text": "발행 2023. 11. 7 / 수정 2023. 12. 1", "expected": {"date": ["2023-11-07", "2023-12-01"]}, "note": "점+공백"}
+{"id": 36, "group": "date", "text": "2024년 2월 29일은 윤일입니다", "expected": {"date": ["2024-02-29"]}, "note": "윤년"}
+{"id": 37, "group": "date", "text": "2023-02-29 은 달력에 없는 날입니다", "expected": {}, "note": "없는 날짜"}
+{"id": 38, "group": "date", "text": "코드 2024-13-45 는 날짜가 아닙니다", "expected": {}, "note": "없는 월"}
+{"id": 39, "group": "date", "text": "비율은 3/4, 점수는 10-2 입니다", "expected": {}, "note": "분수·점수"}
+{"id": 40, "group": "date", "text": "행사 기간: 2024년 3월 15일~17일", "expected": {"date": ["2024-03-15", "2024-03-17"]}, "note": "기간의 뒤쪽 생략"}
+{"id": 41, "group": "date", "text": "Due date: March 15, 2024", "expected": {"date": ["2024-03-15"]}, "note": "영어 표기"}
+{"id": 42, "group": "date", "text": "이천이십사년 삼월 십오일에 만나요", "expected": {"date": ["2024-03-15"]}, "note": "한글 숫자"}
+{"id": 43, "group": "date", "text": "펌웨어 2024.1.15 버전으로 업데이트하세요", "expected": {}, "note": "버전 번호"}
+{"id": 44, "group": "money", "text": "가격: 10,000원", "expected": {"money": [10000]}, "note": "쉼표"}
+{"id": 45, "group": "money", "text": "총액 1억 2천만원 예정", "expected": {"money": [120000000]}, "note": "한글 단위"}
+{"id": 46, "group": "money", "text": "입장료는 $100 입니다", "expected": {"money": [100]}, "note": "달러 기호"}
+{"id": 47, "group": "money", "text": "수강료 35000원, 교재비 5천원", "expected": {"money": [35000, 5000]}, "note": "쉼표 없음·천 단위"}
+{"id": 48, "group": "money", "text": "보증금 3만 5천원을 돌려드립니다", "expected": {"money": [35000]}, "note": "만+천"}
+{"id": 49, "group": "money", "text": "매출 1.5억 원을 달성했습니다", "expected": {"money": [150000000]}, "note": "소수+억"}
+{"id": 50, "group": "money", "text": "예산은 ₩2,500,000 입니다", "expected": {"money": [2500000]}, "note": "원화 기호"}
+{"id": 51, "group": "money", "text": "약 200달러, 50유로, 3,000엔 정도", "expected": {"money": [200, 50, 3000]}, "note": "외화 낱말"}
+{"id": 52, "group": "money", "text": "USD 1,200 또는 900 EUR", "expected": {"money": [1200, 900]}, "note": "통화 코드"}
+{"id": 53, "group": "money", "text": "지원금 3백만원과 2조 3천억원 규모 사업", "expected": {"money": [3000000, 2300000000000]}, "note": "백만·조"}
+{"id": 54, "group": "money", "text": "우리 팀의 3원칙을 지켜 주세요", "expected": {}, "note": "원칙"}
+{"id": 55, "group": "money", "text": "참가자 10,000명이 모였습니다", "expected": {}, "note": "사람 수"}
+{"id": 56, "group": "money", "text": "회비는 오만원입니다", "expected": {"money": [50000]}, "note": "한글 숫자"}
+{"id": 57, "group": "money", "text": "예상 비용은 3~5만원입니다", "expected": {"money": [30000, 50000]}, "note": "범위 앞쪽 단위 생략"}
+{"id": 58, "group": "money", "text": "월세 50에 보증금 500이에요", "expected": {"money": [500000, 5000000]}, "note": "통화 생략"}
+{"id": 59, "group": "money", "text": "셸 스크립트에서 $1 은 첫 번째 인자입니다", "expected": {}, "note": "셸 변수"}
+{"id": 60, "group": "url", "text": "링크: <https://www.example.com/path?q=1>", "expected": {"url": ["https://www.example.com/path?q=1"]}, "note": "꺾쇠·쿼리"}
+{"id": 61, "group": "url", "text": "http://blog.test.kr/post/12 를 참고하세요", "expected": {"url": ["http://blog.test.kr/post/12"]}, "note": "http"}
+{"id": 62, "group": "url", "text": "www.naver.com 에 접속하세요", "expected": {"url": ["https://www.naver.com"]}, "note": "www"}
+{"id": 63, "group": "url", "text": "주소는 https://shop.example.co.kr입니다", "expected": {"url": ["https://shop.example.co.kr"]}, "note": "조사"}
+{"id": 64, "group": "url", "text": "자세한 내용은 https://example.com/docs/guide.html.", "expected": {"url": ["https://example.com/docs/guide.html"]}, "note": "문장 끝 마침표"}
+{"id": 65, "group": "url", "text": "(참고: https://en.wikipedia.org/wiki/Python_(language))", "expected": {"url": ["https://en.wikipedia.org/wiki/Python_(language)"]}, "note": "괄호 짝"}
+{"id": 66, "group": "url", "text": "개발 서버 http://dev.example.com:8080/api/v1?id=3&sort=asc#top", "expected": {"url": ["http://dev.example.com:8080/api/v1?id=3&sort=asc#top"]}, "note": "포트·프래그먼트"}
+{"id": 67, "group": "url", "text": "HTTPS://Example.COM/Path 로 이동", "expected": {"url": ["https://example.com/Path"]}, "note": "대문자 호스트"}
+{"id": 68, "group": "url", "text": "https://a.com, https://b.com/x 둘 다 확인", "expected": {"url": ["https://a.com", "https://b.com/x"]}, "note": "여러 개"}
+{"id": 69, "group": "url", "text": "기사 https://news.example.com/2024/01/15/123456 를 보세요", "expected": {"url": ["https://news.example.com/2024/01/15/123456"]}, "note": "URL 속 날짜"}
+{"id": 70, "group": "url", "text": "파일 이름은 main.py 와 data.csv 입니다", "expected": {}, "note": "파일명"}
+{"id": 71, "group": "url", "text": "naver.com 에서 검색하세요", "expected": {"url": ["https://naver.com"]}, "note": "스킴 생략"}
+{"id": 72, "group": "url", "text": "http://localhost:8000/docs 를 여세요", "expected": {"url": ["http://localhost:8000/docs"]}, "note": "점 없는 호스트"}
+{"id": 73, "group": "url", "text": "https://ko.wikipedia.org/wiki/자연어 를 읽어 보세요", "expected": {"url": ["https://ko.wikipedia.org/wiki/자연어"]}, "note": "한글 경로"}
+{"id": 74, "group": "mixed", "text": "문의: support@company.co.kr, 전화 02-1234-5678 일시: 2024년 3월 15일, 참가비: 50,000원", "expected": {"email": ["support@company.co.kr"], "phone": ["02-1234-5678"], "date": ["2024-03-15"], "money": [50000]}, "note": "과제 예시"}
+{"id": 75, "group": "mixed", "text": "2024-05-01 결제한 129,000원 환불해 주세요. 010-7777-8888", "expected": {"date": ["2024-05-01"], "money": [129000], "phone": ["010-7777-8888"]}, "note": "문의 글"}
+{"id": 76, "group": "mixed", "text": "예약은 https://book.example.com 또는 1644-0000, 보증금 10만원", "expected": {"url": ["https://book.example.com"], "phone": ["1644-0000"], "money": [100000]}, "note": "예약 안내"}
+{"id": 77, "group": "mixed", "text": "오늘 날씨가 정말 좋네요", "expected": {}, "note": "정보 없음"}
+{"id": 78, "group": "mixed", "text": "3층 회의실에서 5명이 2시간 동안 회의했습니다", "expected": {}, "note": "숫자만 있음"}

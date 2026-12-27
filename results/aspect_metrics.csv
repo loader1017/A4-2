@@ -1,0 +1,2 @@
+sentences,tp,fp,fn,precision,recall,f1
+20,28,6,6,0.824,0.824,0.824
